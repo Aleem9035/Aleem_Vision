@@ -1,0 +1,6 @@
+{
+  "name": "VisionForge",
+  "description": "Premium personal portfolio of VisionForge, an Artificial Intelligence & Machine Learning Engineer specializing in computer vision, LLMs, and scalable AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
